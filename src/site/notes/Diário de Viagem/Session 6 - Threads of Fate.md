@@ -36,19 +36,19 @@
 > 
 > ### 5. A Profecia do Tarokka
 > 
-> Grey aceitou o desafio em nome do grupo. Em contrapartida, Eva solicitou que os aventureiros adquirissem um brinquedo na loja Blinsky, em Vallaki, para a sua sobrinha-bisneta Arabelle. A leitura revelou os seguintes pontos:
-> 
-> - **O Traidor:** O **conhecimento histórico** necessário para compreender o inimigo está ligado ao adversário de uma casa nobre; uma alma perdida servirá de guia.
->     
-> - **O Mirmidão:** O **símbolo de proteção** encontra-se num refúgio de lobos que vigia um lago de montanha, na posse da Senhora da Noite.
->     
-> - **O Bispo:** Uma **arma** de vingança, feita de luz solar, jaz numa prisão de âmbar guardada pelo medo do próprio diabo.
->     
-> - **As Brumas:** Uma **aliada** Vistana em busca do seu mentor poderá ser encontrada perto da Abadia de Santa Markovia.
->     
-> - **A Marioneta:** O **confronto final** com Strahd ocorrerá nas grandes alturas do Castelo Ravenloft, perto do seu coração pulsante.
->
-> A sessão terminou com a dispensa do grupo e o aviso final de Madam Eva para que mantivessem absoluto silêncio sobre estas revelações perante qualquer servo do Conde.
+> Grey aceitou o desafio em nome do grupo. Em contrapartida, Eva solicitou que os aventureiros adquirissem um brinquedo na loja Blinsky, em Vallaki, para a sua sobrinha-bisneta Arabelle. 
+>  A sessão terminou com a dispensa do grupo e o aviso final de Madam Eva para que mantivessem absoluto silêncio sobre estas revelações perante qualquer servo do Conde. 
+
+# Profecia
+
+| Carta                         | Elemento     | Profecia                                                                                                              |
+| ----------------------------- | ------------ | --------------------------------------------------------------------------------------------------------------------- |
+| Nine of Glyphs — The Traitor  | Conhecimento | "Vejo o inimigo ancestral de uma casa antiga e nobre. A alma perdida guiar-vos-á até ele."                            |
+| Five of Swords — The Myrmidon | Fé           | "Procurai por um refúgio de lobos nas colinas que vigiam um lago de montanha. O tesouro pertence à Senhora da Noite." |
+| Eight of Glyphs — The Bishop  | Força        | "O que procurais jaz numa prisão de âmbar, onde o diabo teme pisar. A casa do dragão caído pode guiar-vos até lá."    |
+| The Mists                     | Aliança      | "Uma Vistana vagueia por esta terra solitária, à procura do seu mentor. Procurai-a na abadia de Santa Markovia."      |
+| The Marionette                | Diabo        | "Olhai para as grandes alturas. Encontrai o coração pulsante do castelo. Ele aguarda por perto."                      |
+
 
 ![Tarokka Reading.png](/img/user/Images/Handouts/Tarokka%20Reading.png)
 
