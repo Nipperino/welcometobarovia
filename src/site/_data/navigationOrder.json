@@ -1,0 +1,30 @@
+{
+  "/": [
+    "Bem-vindos aos nevoeiros, viajantes!",
+    "Aventureiros",
+    "Mapa de Barovia",
+    "Diário de Viagem",
+    "Inventário",
+    "Locais"
+  ],
+  "/Diário de Viagem": [
+    "People of Barovia",
+    "Session 1 - The Durst Manor",
+    "Session 10 - All Will Be Well",
+    "Session 11 - The Bones of St. Andral",
+    "Session 2 - Meeting Little Walter",
+    "Session 3 - Welcome to Barovia",
+    "Session 4 - Doru’s Trial",
+    "Session 5 - Meeting the Devil",
+    "Session 6 - Threads of Fate",
+    "Session 7 - The Tower of Dragons",
+    "Session 8 - The Way of the Hunter",
+    "Session 9 - Welcome to Vallaki"
+  ],
+  "/Inventário": [
+    "Lobisomem, Dr. Rudolph Van Richten"
+  ],
+  "/Locais": [
+    "Vila de Barovia"
+  ]
+}
